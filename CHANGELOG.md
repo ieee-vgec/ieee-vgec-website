@@ -21,6 +21,7 @@ HOW TO UPDATE THIS FILE (for all contributors, including anyone using AI or vibe
 ## [Unreleased]
 
 ### Added
+
 - Project README with setup guide, team structure, workflow and roadmap.
 - This changelog.
 - Project requirement documents (scope, roles, MVP features, edge cases).
@@ -29,9 +30,11 @@ HOW TO UPDATE THIS FILE (for all contributors, including anyone using AI or vibe
 - CI workflow running against MySQL 8.0.
 
 ### Changed
+
 - Nothing yet.
 
 ### Fixed
+
 - Nothing yet.
 
 ---
