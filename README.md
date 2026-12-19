@@ -78,7 +78,7 @@ All permissions are enforced **on the backend**, not just hidden in the UI.
 ### Prerequisites
 
 - Git
-- PHP 8.3
+- Laravel (PHP 8.3), React, Inertia.js
 - Composer 2
 - Node.js (LTS) and npm
 - MySQL 8.0 (XAMPP or Laragon bundles PHP and MySQL if you want an easy setup)

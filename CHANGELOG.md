@@ -25,6 +25,8 @@ HOW TO UPDATE THIS FILE (for all contributors, including anyone using AI or vibe
 - This changelog.
 - Project requirement documents (scope, roles, MVP features, edge cases).
 - Initial technology decision: Laravel (PHP 8.3), React, Inertia.js, MySQL 8.0, hosted on Hoststack.
+- Initial Laravel + React + Inertia scaffold with MySQL, registration, login and email verification.
+- CI workflow running against MySQL 8.0.
 
 ### Changed
 - Nothing yet.
