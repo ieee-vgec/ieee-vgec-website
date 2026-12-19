@@ -24,15 +24,18 @@ The official website of the **IEEE Student Branch at Vishwakarma Government Engi
 ## Features
 
 ### Public website (no login needed)
+
 Home · Events (Upcoming / Previous) · About Us · Join Us · Board Members · Gallery · Newsletter · Contact · Social links
 
 ### Student features
+
 - Sign up, login, logout, password reset, profile update
 - Event registration with confirmation and status tracking
 - Post-event feedback
 - Event notifications
 
 ### Admin panel (Super Admin)
+
 - Dashboard with registration and attendance statistics
 - Event, student, board member, gallery and content management
 - Participant lists, attendance marking, registration export
@@ -40,6 +43,7 @@ Home · Events (Upcoming / Previous) · About Us · Join Us · Board Members · 
 - Newsletter review and approval
 
 ### Newsletter
+
 Articles from approved IEEE contributors, published only after approval.
 
 > Features outside this list (QR attendance, certificates, alumni portal, etc.) are future enhancements and will not delay the MVP.
@@ -48,12 +52,12 @@ Articles from approved IEEE contributors, published only after approval.
 
 ## User roles
 
-| Role | Access |
-|---|---|
-| Public Visitor | Browse public pages, events, gallery, newsletter |
-| Registered Student | Above, plus profile, event registration, feedback |
-| Approved IEEE Contributor | Student access, plus submit newsletter articles |
-| Super Admin | Full administrative access |
+| Role                      | Access                                            |
+| ------------------------- | ------------------------------------------------- |
+| Public Visitor            | Browse public pages, events, gallery, newsletter  |
+| Registered Student        | Above, plus profile, event registration, feedback |
+| Approved IEEE Contributor | Student access, plus submit newsletter articles   |
+| Super Admin               | Full administrative access                        |
 
 All permissions are enforced **on the backend**, not just hidden in the UI.
 
@@ -61,15 +65,15 @@ All permissions are enforced **on the backend**, not just hidden in the UI.
 
 ## Tech stack
 
-| Layer | Technology |
-|---|---|
-| Backend | Laravel (PHP 8.3) |
-| Frontend | React |
-| Integration | Inertia.js |
-| Database | MySQL 8.0 |
-| Hosting | Hoststack (Laravel hosting) |
-| Version control | Git + GitHub |
-| Styling | To be finalized |
+| Layer           | Technology                  |
+| --------------- | --------------------------- |
+| Backend         | Laravel (PHP 8.3)           |
+| Frontend        | React                       |
+| Integration     | Inertia.js                  |
+| Database        | MySQL 8.0                   |
+| Hosting         | Hoststack (Laravel hosting) |
+| Version control | Git + GitHub                |
+| Styling         | To be finalized             |
 
 ---
 
@@ -78,7 +82,7 @@ All permissions are enforced **on the backend**, not just hidden in the UI.
 ### Prerequisites
 
 - Git
-- PHP 8.3
+- Laravel (PHP 8.3), React, Inertia.js
 - Composer 2
 - Node.js (LTS) and npm
 - MySQL 8.0 (XAMPP or Laragon bundles PHP and MySQL if you want an easy setup)
@@ -158,11 +162,11 @@ This follows the standard Laravel + Inertia (React) layout. Exact folders may ch
 
 ## Team
 
-| Team | Members | Focus |
-|---|---|---|
-| Frontend | Nilesh Suba, Parthvi Patel, Pushkar Kikani | React UI, wireframes, responsive design |
-| Backend | Digvijay Jadav, Priyanshi Jadeja, Meet Jayeshbhai Joshi | Laravel logic, auth, authorization, notifications |
-| Database | Tanish Badane, Venus Sayani | ER design, schema, migrations (with backend) |
+| Team     | Members                                                 | Focus                                             |
+| -------- | ------------------------------------------------------- | ------------------------------------------------- |
+| Frontend | Nilesh Suba, Parthvi Patel, Pushkar Kikani              | React UI, wireframes, responsive design           |
+| Backend  | Digvijay Jadav, Priyanshi Jadeja, Meet Jayeshbhai Joshi | Laravel logic, auth, authorization, notifications |
+| Database | Tanish Badane, Venus Sayani                             | ER design, schema, migrations (with backend)      |
 
 ---
 
@@ -170,12 +174,12 @@ This follows the standard Laravel + Inertia (React) layout. Exact folders may ch
 
 ### Branches
 
-| Branch | Purpose |
-|---|---|
-| `main` | Stable, deployable code. No direct pushes. |
-| `develop` | Integration branch. All features merge here via pull request. |
-| `feature/<name>` | One branch per feature, e.g. `feature/event-registration` |
-| `fix/<name>` | Bug fixes |
+| Branch           | Purpose                                                       |
+| ---------------- | ------------------------------------------------------------- |
+| `main`           | Stable, deployable code. No direct pushes.                    |
+| `develop`        | Integration branch. All features merge here via pull request. |
+| `feature/<name>` | One branch per feature, e.g. `feature/event-registration`     |
+| `fix/<name>`     | Bug fixes                                                     |
 
 ### Contributing
 
@@ -261,4 +265,4 @@ Vishwakarma Government Engineering College, Chandkheda, Ahmedabad, Gujarat
 
 ---
 
-*Built by the IEEE VGEC SB tech team.*
+_Built by the IEEE VGEC SB tech team._
